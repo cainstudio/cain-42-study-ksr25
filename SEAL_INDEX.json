@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr25-latent-subgoal-rsi-2026-12-02": {
+   "seal_label": "OMEGA-000001653",
+   "seal_number": 1653,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "dbb7d181ab9fc9a74dabf654baee98f50a6e16b2b91d516e2d917d5357f881a5",
+   "verifier": "verify_ksr25_offline.py: exit 0 \u00b7 89/89 checks pass",
+   "ip_flagged": 0,
+   "decision_id": "fd_f5b4aff75dc047ff8a9bd8f0",
+   "sealed_at": "2026-12-02T21:24:26Z",
+   "bundle": "https://clawx.click/evidence/ksr25-latent-subgoal-rsi-2026-12-02/"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr25-latent-subgoal-rsi-2026-12-02",
+  "seal": "OMEGA-000001653",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T21:24:26Z",
+  "sealed_merkle_root": "dbb7d181ab9fc9a74dabf654baee98f50a6e16b2b91d516e2d917d5357f881a5",
+  "root_matches": true,
+  "study_verdict": "PENDING_SEALED_RUN"
+ }
+]
